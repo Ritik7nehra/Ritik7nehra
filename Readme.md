@@ -1,16 +1,81 @@
-# 💫 Hi, I’m Ritik—let’s connect!
-🔭 I’m currently working on Data Science, Cloud Computing, Machine Learning, and Analytics-driven AI projects<br><br>👯 I’m looking to collaborate on data analytics platforms, cloud-native applications, machine learning pipelines, and open-source AI/ML projects<br><br>🤝 I’m looking for help with scalable cloud architecture, data pipeline optimization, MLOps, and deploying AI models into production<br><br>🌱 I’m currently learning Data Engineering, Cloud Services, Big Data Analytics, MLOps, and advanced Machine Learning workflows<br><br>⚡ Fun fact I love turning complex datasets into actionable insights and building AI-powered solutions that are practical, scalable, and impactful<br>
+<p align="center">
+<img src="assets/banner.svg" width="100%" alt="Ritik Nehra, AI/ML Engineer. Research Analyst at IU School of Medicine, MS Computer Science at Indiana University.">
+</p>
 
+<p align="center">
+<a href="https://ritik7nehra.github.io/RitikNehra/"><img src="https://img.shields.io/badge/Portfolio-ff2d55?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/ritik7nehra/"><img src="https://img.shields.io/badge/LinkedIn-19171a?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:ritiknehra2003@gmail.com"><img src="https://img.shields.io/badge/Email-19171a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://medium.com/@Ritik7nehra"><img src="https://img.shields.io/badge/Medium-19171a?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritik7nehra/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@Ritik7nehra) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ritiknehra2003@gmail.com) 
+<p align="center">
+I build AI systems you can check: agents with deterministic verification, LLM training code with recorded benchmarks, and data pipelines for health research.<br>
+Open to AI/ML, data and software roles, and to open-source collaboration.
+</p>
 
-# 💻 Tech Stack:
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+<h3>Featured work</h3>
 
- 
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Ritik7nehra/Agentic-Reprofix"><img src="assets/card-reprofix.svg" width="100%" alt="Agentic-Reprofix"></a>
+<p>Agent that reproduces, repairs and verifies broken ML repositories. <b>Best Apps &amp; Agents Track Winner</b>, Nebius × NVIDIA Global AI Hackathon.</p>
+<p><a href="https://github.com/Ritik7nehra/Agentic-Reprofix">Code</a> · <a href="https://agentic-reprofix.onrender.com">Demo (recorded run)</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Ritik7nehra/DistributedGPT-CUDA-Optimized-Distributed-LLM-Training-Engine"><img src="assets/card-distributedgpt.svg" width="100%" alt="DistributedGPT"></a>
+<p>From-scratch GPT training engine with DDP, FSDP2 and custom CUDA kernels. Its RMSNorm kernel ran <b>2.3–5.6× faster than eager PyTorch</b> on a Tesla T4.</p>
+<p><a href="https://github.com/Ritik7nehra/DistributedGPT-CUDA-Optimized-Distributed-LLM-Training-Engine">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Ritik7nehra/GeoEdge"><img src="assets/card-geoedge.svg" width="100%" alt="GeoEdge"></a>
+<p>C++17 system that turns simulated optical-fiber strain into a live 3D shape and locates stiffness damage.</p>
+<p><a href="https://github.com/Ritik7nehra/GeoEdge">Code</a> · <a href="https://ritik7nehra.github.io/GeoEdge/">Live view</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Ritik7nehra/PaperMind-RAG-Research-Assistant"><img src="assets/card-papermind.svg" width="100%" alt="PaperMind"></a>
+<p>Chat with a research PDF. Answers come from retrieved passages, with page citations. LangChain, Chroma, Streamlit.</p>
+<p><a href="https://github.com/Ritik7nehra/PaperMind-RAG-Research-Assistant">Code</a></p>
+</td>
+</tr>
+</table>
 
----
-[![](https://komarev.com/ghpvc/?username=Ritik7nehra&icon=0&color=blue)](https://visitcount.itsvg.in)
+<p>Also: <a href="https://github.com/Ritik7nehra/TerraSentinel-Landslide-Detection-with-Satellite-Imagery">TerraSentinel</a>, landslide detection from satellite imagery with U-Net and FCN.</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<h3>Recognition</h3>
+
+<ul>
+<li><b>Published:</b> <a href="https://onlinelibrary.wiley.com/doi/10.1002/9781394464241.ch13">wind power forecasting with LSTMs</a> (Wiley) · <a href="https://ieeexplore.ieee.org/document/10421152">structural health monitoring with light stress waves</a> (IEEE)</li>
+<li><b>Scholarship:</b> Merit Scholarship, Luddy School for Academic Excellence</li>
+<li><b>Certified:</b> AWS Solutions Architect – Associate · AWS Cloud Practitioner · Databricks Data Engineer Associate · Google Advanced Data Analytics · IBM Data Analyst</li>
+</ul>
+
+<h3>Tech stack</h3>
+
+<p align="center">
+<b>AI / ML</b><br>
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV">
+</p>
+<p align="center">
+<b>Cloud and backend</b><br>
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,fastapi,git" alt="AWS, Google Cloud, Docker, FastAPI, Git">
+</p>
+<p align="center">
+<b>Languages and data</b><br>
+<img src="https://skillicons.dev/icons?i=cpp,java,js,mysql,postgres" alt="C++, Java, JavaScript, MySQL, PostgreSQL">
+</p>
+<p align="center">LangChain · Chroma · AWS Bedrock · CUDA · Databricks · Pandas · NumPy · Streamlit · Power BI · Tableau</p>
+
+<h3>Contributions</h3>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ritik7nehra/Ritik7nehra/output/snake-dark.svg">
+<img src="https://raw.githubusercontent.com/Ritik7nehra/Ritik7nehra/output/snake.svg" width="100%" alt="Snake animation moving across my contribution graph">
+</picture>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Ritik7nehra&color=ff2d55" alt="Profile views">
+</p>
